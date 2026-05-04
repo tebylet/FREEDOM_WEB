@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<servers project="FREEDOM DAYZ">
+  <server id="21210645" image="assets/servak1.png" imageAlt="assets/servak1-2.png" />
+  <server id="23143524" image="assets/servak2.png" imageAlt="assets/servak2-2.png" />
+  <server id="22140517" image="assets/servak3.png" imageAlt="assets/servak3-2.png" />
+  <server id="24799305" image="assets/servak4.png" imageAlt="assets/servak4-2.png" />
+</servers>

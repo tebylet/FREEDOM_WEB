@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FREEDOM DAYZ — DayZ Project</title>
+  <meta name="description" content="FREEDOM DAYZ — DayZ серверы с упором на PVP, стабильность и честный игровой процесс." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="FREEDOM DAYZ">
+      <img src="assets/logo.png" alt="Логотип FREEDOM DAYZ" class="brand__logo" onerror="this.style.display='none'">
+      <span>FREEDOM DAYZ</span>
+    </a>
+
+    <button class="burger" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" aria-label="Главное меню">
+      <a href="#about">О проекте</a>
+      <a href="#servers">Серверы</a>
+      <a href="#connect">Подключение</a>
+      <a href="#sections">Разделы</a>
+      <a class="nav__shop" href="https://example.com" target="_blank" rel="noopener">Магазин</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section screen-section">
+      <div class="hero__overlay"></div>
+      <div class="hero__content compact-content">
+        <p class="eyebrow">DAYZ COMMUNITY SERVER</p>
+        <h1>FREEDOM DAYZ</h1>
+        <p class="hero__text">Выживание, PVP, ивенты и стабильные серверы для тех, кто ценит атмосферу настоящего DayZ.</p>
+        <div class="hero__buttons">
+          <a class="btn btn--primary" href="https://vk.com/your_community" target="_blank" rel="noopener">Присоединиться к VK</a>
+          <a class="btn btn--secondary" href="https://discord.gg/your_invite" target="_blank" rel="noopener">Войти в Discord</a>
+          <a class="btn btn--shop" href="https://example.com" target="_blank" rel="noopener">Перейти в магазин</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section screen-section about">
+      <div class="compact-content">
+        <div class="section-heading section-heading--center">
+          <p class="eyebrow">О проекте</p>
+          <h2>Игровой опыт без лишнего шума</h2>
+          <p>Пять принципов проекта в одной линии: минимум лишнего, больше динамики и стабильная игра.</p>
+        </div>
+
+        <div class="features-line">
+          <article class="feature-card feature-card--mini">
+            <img src="assets/about-1.jpg" alt="Минимум модов" onerror="this.src='assets/placeholder.jpg'">
+            <h3>Минимум модов</h3>
+            <p>Только необходимый набор, без перегруза клиента и сервера.</p>
+          </article>
+          <article class="feature-card feature-card--mini">
+            <img src="assets/about-2.jpg" alt="Акцент на PVP" onerror="this.src='assets/placeholder.jpg'">
+            <h3>Акцент на PVP</h3>
+            <p>Опасные маршруты, рейды, перестрелки и честная конкуренция.</p>
+          </article>
+          <article class="feature-card feature-card--mini">
+            <img src="assets/about-3.jpg" alt="Стабильные серверы" onerror="this.src='assets/placeholder.jpg'">
+            <h3>Стабильность</h3>
+            <p>Контроль рестартов, производительности и технического состояния.</p>
+          </article>
+          <article class="feature-card feature-card--mini">
+            <img src="assets/about-4.jpg" alt="Администрация" onerror="this.src='assets/placeholder.jpg'">
+            <h3>Администрация</h3>
+            <p>Надёжная команда, быстрые ответы и дружелюбное сообщество.</p>
+          </article>
+          <article class="feature-card feature-card--mini">
+            <img src="assets/about-5.jpg" alt="Ивенты" onerror="this.src='assets/placeholder.jpg'">
+            <h3>Разнообразие</h3>
+            <p>Ивенты, активности, разные стили игры и новые ситуации.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="servers" class="section screen-section servers">
+      <div class="compact-content">
+        <div class="section-heading">
+          <p class="eyebrow">Серверы</p>
+          <h2>Серверы сообщества</h2>
+          <p>Онлайн и статус подтягиваются через BattleMetrics API. Картинки серверов меняются автоматически.</p>
+        </div>
+
+        <div class="servers-grid">
+          <div class="server-slot" id="server1">
+            <div class="server-slider">
+              <img class="mySlides" src="assets/servak1.png" alt="Сервер 1">
+              <img class="mySlides" src="assets/servak1-2.png" alt="Сервер 1">
+            </div>
+          </div>
+          <div class="server-slot" id="server2">
+            <div class="server-slider">
+              <img class="mySlides2" src="assets/servak2.png" alt="Сервер 2">
+              <img class="mySlides2" src="assets/servak2-2.png" alt="Сервер 2">
+            </div>
+          </div>
+          <div class="server-slot" id="server3">
+            <div class="server-slider">
+              <img class="mySlides3" src="assets/servak3.png" alt="Сервер 3">
+              <img class="mySlides3" src="assets/servak3-2.png" alt="Сервер 3">
+            </div>
+          </div>
+          <div class="server-slot" id="server4">
+            <div class="server-slider">
+              <img class="mySlides4" src="assets/servak4.png" alt="Сервер 4">
+              <img class="mySlides4" src="assets/servak4-2.png" alt="Сервер 4">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="connect" class="section screen-section connect">
+      <div class="compact-content">
+        <div class="section-heading">
+          <p class="eyebrow">Подключение</p>
+          <h2>Как подключиться к серверу</h2>
+          <p>Короткая инструкция по шагам и место для видео с YouTube-канала проекта.</p>
+        </div>
+
+        <div class="connect-layout">
+          <ol class="steps">
+            <li><span>01</span><strong>Установите DayZ</strong><p>Проверьте актуальную версию игры и запустите лаунчер.</p></li>
+            <li><span>02</span><strong>Найдите сервер</strong><p>В поиске серверов введите FREEDOM DAYZ или используйте IP.</p></li>
+            <li><span>03</span><strong>Подпишитесь на моды</strong><p>Лаунчер предложит загрузить нужный минимум модификаций.</p></li>
+            <li><span>04</span><strong>Зайдите в Discord</strong><p>Читайте правила, новости, ивенты и объявления администрации.</p></li>
+          </ol>
+
+          <div class="video-box">
+            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Видеоинструкция FREEDOM DAYZ" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sections" class="section screen-section sections">
+      <div class="compact-content">
+        <div class="section-heading section-heading--center">
+          <p class="eyebrow">Разделы</p>
+          <h2>Полезные страницы</h2>
+          <p>Каждый раздел вынесен в отдельную папку и уже имеет демо-страницу.</p>
+        </div>
+
+        <div class="section-links">
+          <a href="guides/" class="section-link"><span>Гайды</span><small>Обучение, советы, механики</small></a>
+          <a href="crafts/" class="section-link"><span>Крафты</span><small>Рецепты и полезные комбинации</small></a>
+          <a href="items/" class="section-link"><span>Предметы</span><small>Оружие, броня, расходники</small></a>
+          <a href="https://example.com" target="_blank" rel="noopener" class="section-link section-link--shop"><span>Магазин</span><small>Поддержать проект и получить услуги</small></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <strong>FREEDOM DAYZ</strong>
+      <p>Проект создан игроками для игроков. Все права на DayZ принадлежат их правообладателям.</p>
+    </div>
+    <div class="footer__links">
+      <a href="https://vk.com/your_community" target="_blank" rel="noopener">VK</a>
+      <a href="https://discord.gg/your_invite" target="_blank" rel="noopener">Discord</a>
+      <a href="https://example.com" target="_blank" rel="noopener">Магазин</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
